@@ -4,9 +4,9 @@
   "version": "0.0.0",
   "source": "src/index.html",
   "scripts": {
-    "start": "parcel",
-    "build:all": "rm -rf dist && parcel build && cp -r src/assets dist/assets",
-    "build": "parcel build"
+    "start": "node init && parcel",
+    "build:all": "node init && rm -rf dist && parcel build && cp -r src/assets dist/assets",
+    "build": "node init && parcel build"
   },
   "dependencies": {
     "@parcel/config-default": "^2.15.4",
