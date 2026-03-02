@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "description": "",
   "scripts": {
-    "start": "parcel src/index.html",
-    "build": "parcel build src/index.html",
+    "start": "node init && parcel src/index.html",
+    "build": "node init && parcel build src/index.html",
     "tsc": "tsc --noEmit",
     "format": "prettier --write \"src/**/*.{ts,html,css,json}\""
   },
